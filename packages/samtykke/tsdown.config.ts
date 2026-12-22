@@ -2,6 +2,9 @@ import { defineConfig } from "tsdown";
 
 export default defineConfig({
   entry: ["src/index.ts", "src/web.ts"],
+  dts: true,
+  tsconfig: "tsconfig.lib.json",
+  sourcemap: true,
   inputOptions: {
     onLog(level, log, defaultHandler) {
       // Silence warnings for "use client" directives which was introduced in rolldown v1.2.9

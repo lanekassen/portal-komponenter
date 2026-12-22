@@ -10,14 +10,17 @@ Rendrer CMS-output som React-elementer eller DOM-noder.
 ```tsx
 import { RichText } from "@lanekassen/portal-riktekst";
 
-<RichText value={{ tagName: "p", text: "Hei!" }} />
+<RichText value={{ tagName: "p", text: "Hei!" }} />;
 ```
 
 Overstyr tagger med `components`, for eksempel med `Link` fra Next.js:
 
 ```tsx
 import Link from "next/link";
-import { RichText, type RichTextComponentProps } from "@lanekassen/portal-riktekst";
+import {
+  RichText,
+  type RichTextComponentProps,
+} from "@lanekassen/portal-riktekst";
 
 function NextLink({ attributes, children }: RichTextComponentProps) {
   const { href, ...rest } = attributes;
@@ -26,19 +29,26 @@ function NextLink({ attributes, children }: RichTextComponentProps) {
     return <a {...rest}>{children}</a>;
   }
 
-  return <Link {...rest} href={href}>{children}</Link>;
+  return (
+    <Link {...rest} href={href}>
+      {children}
+    </Link>
+  );
 }
 
 <RichText
   value={{ tagName: "a", attributes: { href: "/hjelp" }, text: "Hjelp" }}
   components={{ a: NextLink }}
-/>
+/>;
 ```
 
 ## Native DOM
 
 ```ts
-import { renderRichText, type HtmlParsedOutput } from "@lanekassen/portal-riktekst/web";
+import {
+  renderRichText,
+  type HtmlParsedOutput,
+} from "@lanekassen/portal-riktekst/web";
 
 const tekst: HtmlParsedOutput = { tagName: "p", text: "Hei!" };
 const container = document.querySelector("#innhold");

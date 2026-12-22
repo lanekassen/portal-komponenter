@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "noEmit": false,
+    "emitDeclarationOnly": true,
+    "isolatedDeclarations": true,
+    "rootDir": "src",
+    "outDir": "node_modules/.cache/tsc/lib",
+    "tsBuildInfoFile": "node_modules/.cache/tsc/lib.tsbuildinfo"
+  },
+  "include": ["src/**/*"],
+  "exclude": ["src/**/*.test.ts", "src/**/*.test.tsx"]
+}

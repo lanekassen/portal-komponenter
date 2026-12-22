@@ -11,10 +11,10 @@ React:
 import { SamtykkeBanner } from "@lanekassen/portal-samtykke";
 
 <SamtykkeBanner
-	config={{
-		monitorEndepunkt: "/api/monitor",
-		teksterEndepunkt: "/api/tekster",
-	}}
+  config={{
+    monitorEndepunkt: "/api/monitor",
+    teksterEndepunkt: "/api/tekster",
+  }}
 />;
 ```
 
