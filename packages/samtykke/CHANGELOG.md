@@ -1,5 +1,13 @@
 # @lanekassen/portal-samtykke
 
+## 0.1.5
+
+### Patch Changes
+
+- 946bb6f: Declaration maps (`.d.mts.map`) are no longer published, since they pointed to unpublished source files.
+- Updated dependencies [946bb6f]
+  - @lanekassen/portal-riktekst@0.2.2
+
 ## 0.1.4
 
 ### Patch Changes

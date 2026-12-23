@@ -1,5 +1,11 @@
 # @lanekassen/portal-riktekst
 
+## 0.2.2
+
+### Patch Changes
+
+- 946bb6f: Declaration maps (`.d.mts.map`) are no longer published, since they pointed to unpublished source files.
+
 ## 0.2.1
 
 ### Patch Changes
